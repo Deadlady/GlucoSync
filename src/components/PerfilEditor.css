@@ -1,0 +1,140 @@
+.form-card {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.form-card h2 {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+.form-card input[type="text"],
+.form-card input[type="file"],
+.form-card input[type="password"] {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-card button {
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.2rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-card button:hover {
+  background-color: #2980b9;
+}
+
+.form-card hr {
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+.form-card h3 {
+  margin-top: 2rem;
+  font-size: 1.4rem;
+  color: #34495e;
+}
+
+.form-card img {
+  display: block;
+  margin: 1rem auto;
+  border-radius: 8px;
+}
+
+.form-card .qr-section {
+  margin-top: 1rem;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.form-card .qr-section img {
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.form-card .qr-section input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 1rem;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.form-card .qr-section button {
+  margin-top: 1rem;
+  background-color: #2ecc71;
+}
+
+.form-card .qr-section button:hover {
+  background-color: #27ae60;
+}
+
+.form-card p {
+  margin-top: 1rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.qr-section {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.qr-section img {
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 300px;
+}

@@ -1,0 +1,120 @@
+/* --- Contenedor Principal de la Tabla --- */
+.tabla-container {
+  background-color: #2d3748; /* Mismo fondo oscuro que el formulario */
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  max-width: 1100px; /* Ajustado para una tabla más ancha */
+  margin: 2rem auto;
+  color: #edf2f7;
+  overflow-x: auto; /* Permite scroll horizontal si el contenido es muy ancho */
+}
+
+/* --- Título de la Tabla --- */
+.tabla-titulo {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Tabla Principal --- */
+.tabla-productos {
+  width: 100%;
+  border-collapse: collapse; /* Une los bordes de las celdas */
+  border-spacing: 0;
+}
+
+/* --- Encabezados de la Tabla (th) --- */
+.tabla-th {
+  background-color: #4a5568; /* Un gris un poco más claro para el header */
+  color: #cbd5e0;
+  font-weight: bold;
+  text-align: left;
+  padding: 12px 15px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  border-bottom: 3px solid #63b3ed; /* Acento de color */
+}
+
+/* --- Celdas de la Tabla (td) --- */
+.tabla-td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #4a5568; /* Línea sutil para separar filas */
+  vertical-align: middle; /* Centra el contenido verticalmente */
+}
+
+/* --- Fila de la Tabla (tr) --- */
+.tabla-fila:hover {
+  background-color: #4a5568; /* Efecto hover para resaltar la fila */
+}
+
+/* --- Indicadores de Estado (Píldoras) --- */
+.status-activo,
+.status-inactivo {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.8rem;
+  display: inline-block;
+  text-align: center;
+}
+
+.status-activo {
+  color: #1a202c;
+  background-color: #68d391; /* Verde brillante */
+}
+
+.status-inactivo {
+  color: #1a202c;
+  background-color: #fc8181; /* Rojo brillante */
+}
+
+/* --- Contenedor de Botones de Acciones --- */
+.acciones-cell {
+  display: flex;
+  gap: 0.5rem; /* Espacio entre botones */
+}
+
+/* --- Estilo Base para Botones de Acción --- */
+.btn-accion {
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-accion:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Botón de Editar --- */
+.btn-editar {
+  background-color: #4299e1; /* Azul */
+}
+
+.btn-editar:hover {
+  background-color: #3182ce;
+}
+
+/* --- Botón de Eliminar --- */
+.btn-eliminar {
+  background-color: #e53e3e; /* Rojo */
+}
+
+.btn-eliminar:hover {
+  background-color: #c53030;
+}
+
+/* --- Mensaje cuando no hay productos --- */
+.tabla-vacia-mensaje {
+  text-align: center;
+  padding: 2rem;
+  color: #a0aec0;
+  font-style: italic;
+}

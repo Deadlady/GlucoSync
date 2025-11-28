@@ -1,0 +1,146 @@
+/* --- Contenedor Principal del Formulario --- */
+.form-producto {
+  background-color: #2d3748; /* Fondo oscuro */
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  max-width: 600px;
+  margin: 2rem auto;
+  color: #edf2f7; /* Texto claro por defecto */
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Espacio entre elementos */
+}
+
+/* --- Título del Formulario --- */
+.form-titulo {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Estilo General para Inputs y Textarea --- */
+.form-input {
+  width: 100%;
+  background-color: #4a5568;
+  border: 2px solid transparent; /* Borde transparente por defecto */
+  border-radius: 8px;
+  padding: 12px 15px;
+  color: #ffffff;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input::placeholder {
+  color: #a0aec0;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #63b3ed; /* Color de borde al enfocar */
+  box-shadow: 0 0 0 3px rgba(99, 179, 237, 0.4);
+}
+
+/* --- Contenedor para inputs en la misma fila (precio y stock) --- */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+
+/* --- Mensajes de Error --- */
+.form-error {
+  color: #fc8181;
+  font-size: 0.875rem;
+  margin-top: 5px;
+}
+
+/* --- Estilo para el Input de Archivo --- */
+.form-input-file {
+  color: #a0aec0;
+  cursor: pointer;
+}
+
+.form-input-file::file-selector-button {
+  background-color: #63b3ed;
+  color: #1a202c;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.form-input-file::file-selector-button:hover {
+  background-color: #4299e1;
+}
+
+.file-selected-text {
+  color: #68d391; /* Verde para confirmar selección */
+  font-size: 0.875rem;
+}
+
+/* --- Contenedor para el Checkbox --- */
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #cbd5e0;
+}
+
+.form-checkbox {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #718096;
+  border-radius: 5px;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.form-checkbox:checked {
+  background-color: #63b3ed;
+  border-color: #63b3ed;
+}
+
+.form-checkbox:checked::before {
+  content: '✔';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #1a202c;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* --- Botón de Envío --- */
+.form-boton {
+  background: linear-gradient(90deg, #4299e1, #5a67d8);
+  color: white;
+  font-weight: bold;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: 1rem;
+}
+
+.form-boton:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.form-boton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

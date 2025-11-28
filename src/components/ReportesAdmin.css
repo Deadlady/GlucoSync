@@ -1,0 +1,12 @@
+.reportes-panel {
+  padding: 2rem;
+  background: #f9f9f9;
+}
+
+.tarjeta-reporte {
+  background: white;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-left: 5px solid #00539C;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,309 @@
+.home-container {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  padding: 2rem;
+  background-color: #f5faff;
+  color: #333;
+  position: relative;
+  animation: fadeIn 0.8s ease-in;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Logo flotante con entrada suave */
+.logo-flotante {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 60px;
+  height: auto;
+  opacity: 0.9;
+  z-index: 10;
+  animation: logoFade 1.2s ease-in;
+}
+
+@keyframes logoFade {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 0.9; transform: scale(1); }
+}
+
+/* Hero refinado con fondo animado */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #111;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  background: linear-gradient(270deg, #0078d4cc, #00b4d8cc);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: auto;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 1s ease-in;
+}
+
+.hero-subtitle {
+  font-size: 1.4rem;
+  color: #f0f8ff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1.2s ease-in;
+}
+
+.marca {
+  color: #ffffff;
+  font-weight: bold;
+  background: linear-gradient(to right, #ffffff, #cce6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Partículas flotantes */
+.particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.particles span {
+  position: absolute;
+  display: block;
+  width: 8px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  animation: float 10s linear infinite;
+}
+
+.particles span:nth-child(1) { left: 20%; animation-delay: 0s; top: 80%; }
+.particles span:nth-child(2) { left: 40%; animation-delay: 2s; top: 60%; }
+.particles span:nth-child(3) { left: 60%; animation-delay: 4s; top: 70%; }
+.particles span:nth-child(4) { left: 80%; animation-delay: 6s; top: 50%; }
+.particles span:nth-child(5) { left: 30%; animation-delay: 8s; top: 90%; }
+
+@keyframes float {
+  0% { transform: translateY(0) scale(1); opacity: 0.3; }
+  50% { transform: translateY(-100px) scale(1.2); opacity: 0.6; }
+  100% { transform: translateY(-200px) scale(1); opacity: 0; }
+}
+
+/* Animaciones por sección */
+.fade-in {
+  animation: fadeIn 1s ease-in;
+}
+.slide-up {
+  animation: slideUp 1s ease-out;
+}
+.zoom-in {
+  animation: zoomIn 0.8s ease-in;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Secciones institucionales con fondo alternado */
+section:nth-of-type(odd) {
+  background-color: #ffffff;
+}
+section:nth-of-type(even) {
+  background-color: #f0f8ff;
+}
+section {
+  padding: 2rem 1rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 120, 212, 0.05);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+section:hover {
+  transform: translateY(-4px);
+}
+
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+  color: #0078d4;
+  position: relative;
+  display: inline-block;
+}
+section h2::before {
+  content: '🩺';
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+  display: inline-block;
+  vertical-align: middle;
+}
+section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #0078d4;
+  margin: 0.5rem auto 1rem;
+  border-radius: 2px;
+  animation: growLine 1s ease-in-out;
+}
+
+@keyframes growLine {
+  from { width: 0; opacity: 0; }
+  to { width: 60px; opacity: 1; }
+}
+
+section p {
+  font-size: 1rem;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Ventajas como tarjetas */
+.ventajas ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.ventajas li {
+  background-color: #ffffff;
+  border: 1px solid #cce6ff;
+  border-left: 6px solid #0078d4;
+  border-radius: 8px;
+  padding: 1rem;
+  font-size: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 120, 212, 0.1);
+  transition: transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ventajas li:hover {
+  transform: scale(1.03);
+}
+
+.ventajas li::before {
+  content: '✔️';
+  color: #0078d4;
+  font-size: 1.2rem;
+}
+
+/* CTA final */
+.cta-final {
+  text-align: center;
+  background-color: #eaf4ff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 120, 212, 0.1);
+}
+
+.pulse-button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+  box-shadow: 0 0 0 0 rgba(0, 120, 212, 0.4);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.pulse-button:hover {
+  background-color: #005fa3;
+  transform: scale(1.05);
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(0, 120, 212, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(0, 120, 212, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 120, 212, 0); }
+}
+
+/* Footer institucional */
+.footer {
+  background-color: #0078d4;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+  border-top: 4px solid #005fa3;
+}
+
+.footer a {
+  color: #ffffff;
+  text-decoration: underline;
+  margin: 0 0.3rem;
+}
+
+.footer a:hover {
+  color: #cce6ff;
+}
+
+.footer-social {
+  margin-top: 1rem;
+}
+
+.footer-content p {
+  margin: 0.5rem 0;
+}
+
+.footer-links {
+  margin-top: 1rem;
+}
+
+.footer-links a {
+  margin: 0 0.5rem;
+  font-weight: 500;
+}

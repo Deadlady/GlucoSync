@@ -1,0 +1,145 @@
+:root {
+  --color-azul-oscuro: #2C3E50;
+  --color-azul-claro: #3498DB;
+  --color-azul-hover: #2980B9;
+  --color-beige: #F5F5DC;
+  --color-beige-suave: #EDE9D5;
+  --color-exito: #2ecc71;
+  --fuente-base: 'Segoe UI', sans-serif;
+}
+
+/* Fondo institucional */
+.compra-exitosa-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, var(--color-beige), var(--color-beige-suave));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  font-family: var(--fuente-base);
+  animation: fadeIn 0.8s ease-in;
+}
+
+/* Tarjeta central */
+.compra-card {
+  background-color: #fff;
+  padding: 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  animation: slideUp 0.6s ease-out;
+}
+
+/* Título y mensaje */
+.compra-card h2 {
+  font-size: 2rem;
+  color: var(--color-exito);
+  margin-bottom: 1rem;
+}
+
+.compra-card p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 2rem;
+}
+
+/* Resumen de compra */
+.compra-resumen {
+  background-color: var(--color-beige-suave);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.compra-resumen h3 {
+  font-size: 1.2rem;
+  color: var(--color-azul-oscuro);
+  margin-bottom: 1rem;
+}
+
+.compra-resumen p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.compra-resumen ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.compra-resumen li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 0.4rem;
+}
+
+/* Total final */
+.total-final {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--color-azul-claro);
+  margin-top: 1rem;
+}
+
+/* Botones */
+.compra-acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.btn-pdf,
+.btn-volver {
+  padding: 0.8rem 1.4rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-pdf {
+  background-color: var(--color-exito);
+  color: white;
+  animation: pulse 2s infinite;
+}
+
+.btn-pdf:hover {
+  background-color: #27ae60;
+  transform: scale(1.05);
+}
+
+.btn-volver {
+  background-color: var(--color-azul-claro);
+  color: white;
+}
+
+.btn-volver:hover {
+  background-color: var(--color-azul-hover);
+  transform: scale(1.05);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}

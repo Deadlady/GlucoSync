@@ -1,0 +1,183 @@
+:root {
+  --color-azul-oscuro: #2C3E50;
+  --color-azul-claro: #3498DB;
+  --color-beige: #F5F5DC;
+  --color-beige-suave: #EDE9D5;
+  --color-error: #c0392b;
+  --color-exito: #2ecc71;
+}
+
+/* Página */
+.register-page {
+  background-color: var(--color-beige);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 1rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Tarjeta */
+.register-card {
+  background-color: var(--color-beige-suave);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Título */
+.register-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--color-azul-oscuro);
+}
+
+/* Formulario */
+.register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs */
+.register-card input {
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.register-card input:focus {
+  border-color: var(--color-azul-claro);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+/* Botón */
+.register-card button {
+  background-color: var(--color-azul-claro);
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-card button:hover {
+  background-color: #2980B9;
+}
+
+/* Mensaje */
+.register-card p {
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: 500;
+}
+
+.register-card p.exito {
+  color: var(--color-exito);
+}
+
+.register-card p.error {
+  color: var(--color-error);
+}
+
+/* Link interactivo */
+.link-text,
+.register-card p span {
+  color: var(--color-azul-claro);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.link-text:hover,
+.register-card p span:hover {
+  color: #2980B9;
+}
+
+/* Botón Google */
+.google-login {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.google-login p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--color-azul-oscuro);
+}
+
+.google-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #ffffff;
+  color: #444;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.google-btn:hover {
+  box-shadow: 0 0 10px rgba(66, 133, 244, 0.3);
+  transform: scale(1.03);
+}
+
+.google-btn img {
+  width: 20px;
+  height: 20px;
+}
+.input-filled {
+  border-color: var(--color-azul-claro);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.pulse-button {
+  background-color: var(--color-azul-claro);
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.pulse-button:hover {
+  background-color: #2980B9;
+  transform: scale(1.05);
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(52, 152, 219, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(52, 152, 219, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(52, 152, 219, 0); }
+}
+
+.mensaje-registro {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.mensaje-registro.exito {
+  color: var(--color-exito);
+}
+
+.mensaje-registro.error {
+  color: var(--color-error);
+}

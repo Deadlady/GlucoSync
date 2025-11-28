@@ -1,0 +1,161 @@
+:root {
+  --color-azul-oscuro: #2C3E50;
+  --color-azul-claro: #3498DB;
+  --color-azul-hover: #2980B9;
+  --color-beige: #F5F5DC;
+  --color-beige-suave: #EDE9D5;
+  --color-error: #c0392b;
+  --color-exito: #2ecc71;
+  --fuente-base: 'Segoe UI', sans-serif;
+}
+
+/* Contenedor principal */
+.carrito-container {
+  padding: 2rem;
+  background: linear-gradient(to bottom right, var(--color-beige), var(--color-beige-suave));
+  font-family: var(--fuente-base);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título */
+.carrito-container h2 {
+  font-size: 2rem;
+  color: var(--color-azul-oscuro);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Carrito vacío */
+.carrito-vacio {
+  font-size: 1.1rem;
+  color: #666;
+  text-align: center;
+}
+
+/* Lista de productos */
+.carrito-lista {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+/* Item de producto */
+.carrito-item {
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  gap: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.carrito-item:hover {
+  transform: translateY(-3px);
+}
+
+/* Imagen */
+.carrito-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.carrito-item:hover .carrito-img {
+  transform: scale(1.05);
+}
+
+/* Información */
+.carrito-info {
+  flex: 1;
+}
+
+.carrito-info h4 {
+  font-size: 1.2rem;
+  color: var(--color-azul-oscuro);
+  margin-bottom: 0.3rem;
+}
+
+.carrito-info p {
+  font-size: 1rem;
+  color: #444;
+}
+
+/* Botón eliminar */
+.carrito-eliminar {
+  background-color: var(--color-error);
+  color: white;
+  border: none;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.carrito-eliminar:hover {
+  background-color: #a93226;
+  transform: scale(1.2) rotate(-10deg);
+}
+
+/* Total y botones */
+.carrito-total {
+  text-align: center;
+  animation: fadeIn 0.8s ease-in;
+}
+
+.carrito-total p {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--color-azul-oscuro);
+  margin-bottom: 1rem;
+}
+
+/* Botones */
+.carrito-btn {
+  margin: 0.5rem;
+  padding: 0.8rem 1.4rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.carrito-btn.vaciar {
+  background-color: var(--color-error);
+  color: white;
+}
+
+.carrito-btn.vaciar:hover {
+  background-color: #a93226;
+  transform: scale(1.05);
+}
+
+.carrito-btn.comprar {
+  background-color: var(--color-azul-claro);
+  color: white;
+}
+
+.carrito-btn.comprar:hover {
+  background-color: var(--color-azul-hover);
+  transform: scale(1.05);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

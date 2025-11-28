@@ -1,0 +1,164 @@
+:root {
+  --color-azul-oscuro: #2C3E50;
+  --color-azul-claro: #3498DB;
+  --color-azul-hover: #2980B9;
+  --color-beige: #F5F5DC;
+  --color-beige-suave: #EDE9D5;
+  --color-error: #c0392b;
+  --color-exito: #2ecc71;
+  --fuente-base: 'Segoe UI', sans-serif;
+}
+
+/* Fondo institucional */
+.detalle-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, var(--color-beige), var(--color-beige-suave));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+  font-family: var(--fuente-base);
+  animation: fadeIn 0.8s ease-in;
+}
+
+/* Imagen con efecto */
+.detalle-img {
+  width: 100%;
+  max-width: 420px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+  margin-bottom: 2rem;
+}
+
+.detalle-img:hover {
+  transform: scale(1.03);
+}
+
+/* Tarjeta flotante */
+.detalle-info {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  animation: slideUp 0.6s ease-out;
+}
+
+.detalle-info h2 {
+  font-size: 2rem;
+  color: var(--color-azul-oscuro);
+  margin-bottom: 1rem;
+}
+
+.detalle-info p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 0.8rem;
+}
+
+.detalle-info strong {
+  color: var(--color-azul-oscuro);
+}
+
+/* Estado animado */
+.detalle-info .activo,
+.detalle-info .inactivo {
+  display: inline-block;
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  animation: pulseEstado 1.5s infinite;
+}
+
+.detalle-info .activo {
+  background-color: rgba(46, 204, 113, 0.1);
+  color: var(--color-exito);
+}
+
+.detalle-info .inactivo {
+  background-color: rgba(192, 57, 43, 0.1);
+  color: var(--color-error);
+}
+
+/* Botones con íconos */
+.btn-agregar,
+.btn-comprar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0.5rem;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-agregar {
+  background-color: var(--color-azul-claro);
+  color: white;
+}
+
+.btn-agregar:hover {
+  background-color: var(--color-azul-hover);
+  transform: scale(1.05);
+}
+
+.btn-comprar {
+  background-color: var(--color-exito);
+  color: white;
+}
+
+.btn-comprar:hover {
+  background-color: #27ae60;
+  transform: scale(1.05);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseEstado {
+  0% { box-shadow: 0 0 0 0 rgba(0,0,0,0.1); }
+  70% { box-shadow: 0 0 0 10px rgba(0,0,0,0); }
+  100% { box-shadow: 0 0 0 0 rgba(0,0,0,0); }
+}
+.btn-comprar.cargando {
+  position: relative;
+  background-color: #27ae60;
+  color: white;
+  pointer-events: none;
+}
+
+.btn-comprar.cargando::after {
+  content: '';
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  border: 2px solid white;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spinner 0.8s linear infinite;
+}
+
+@keyframes spinner {
+  to { transform: translateY(-50%) rotate(360deg); }
+}
